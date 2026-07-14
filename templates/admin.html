@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard | Analytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='admin_style.css') }}">
+</head>
+<body>
+    <div class="admin-container">
+        <header>
+            <h1>📊 Sales Funnel & Order Dashboard</h1>
+            <p>Real-time tracking of user behavior and payments</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="graph-section">
+                <h3>🛒 Customer Journey Funnel</h3>
+                {% if funnel_url %}
+                    <img src="data:image/png;base64,{{ funnel_url }}" class="funnel-graph">
+                {% else %}
+                    <div class="no-data">No funnel data yet.</div>
+                {% endif %}
+            </div>
+
+            <div class="graph-section">
+                <h3>💳 Payment Mode Distribution</h3>
+                {% if pay_url %}
+                    <img src="data:image/png;base64,{{ pay_url }}" class="funnel-graph">
+                {% else %}
+                    <div class="no-data">No purchase data yet.</div>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="stats-footer">
+            <a href="/product" class="back-btn">← Back to Shop</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+body {
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+.login-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 350px;
+    transition: transform 0.3s ease;
+}
+.login-box:hover {
+    transform: translateY(-5px); /* Card lifts up on hover */
+}
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+input:focus {
+    border-color: #2a5298;
+}
+button {
+    width: 100%;
+    padding: 15px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background: #1e3c72;
+    letter-spacing: 1px; /* Fun text effect */
+    box-shadow: 0 5px 15px rgba(42, 82, 152, 0.4);
+}

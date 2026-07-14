@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Premium Bag Shop</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='product_style.css') }}">
+</head>
+<body>
+    <div class="nav">👜 Bag Store Admin</div>
+    <div class="product-container">
+        <img src="{{ url_for('static', filename='bag.jpg') }}" alt="Bag">
+        <div class="details">
+            <h1>Urban Explorer Backpack</h1>
+            <p class="price">₹1,499</p>
+            <div class="actions">
+                <button type="button" class="btn cart-btn" onclick="addToCart()">
+                    Add to Cart
+                </button>
+
+                <button type="button" class="btn buy-btn" onclick="window.location.href='/checkout_step'">
+                    Buy Now
+                </button>
+            </div>
+
+            <script>
+                function addToCart() {
+                    alert('Added to Cart! 🎒');
+                    window.location.href = "/track/add_to_cart";
+                }
+            </script>
+        </div>
+    </div>
+</body>
+</html>

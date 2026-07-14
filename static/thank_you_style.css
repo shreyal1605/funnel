@@ -1,0 +1,23 @@
+body { background: #eefaf3; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: sans-serif; }
+.success-msg {
+    text-align: center; background: white; padding: 60px;
+    border-radius: 30px; box-shadow: 0 20px 50px rgba(46, 213, 115, 0.15);
+}
+.icon { 
+    font-size: 80px; 
+    display: inline-block;
+    animation: bounce 2s infinite; 
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-20px);}
+    60% {transform: translateY(-10px);}
+}
+.back-link {
+    display: inline-block; margin-top: 30px; text-decoration: none;
+    color: #2ed573; font-weight: bold; border: 2px solid #2ed573;
+    padding: 10px 25px; border-radius: 50px; transition: 0.3s;
+}
+.back-link:hover {
+    background: #2ed573; color: white;
+}

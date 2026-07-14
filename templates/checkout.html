@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout | Secure Order</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='checkout_style.css') }}">
+</head>
+<body>
+
+    <div class="checkout-wrapper">
+        <div class="checkout-card">
+            <h2>🚚 Delivery Details</h2>
+            <form action="/track/purchase" method="GET">
+                
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" name="first_name" placeholder="e.g. Rahul" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Surname</label>
+                        <input type="text" name="Surname" placeholder="e.g. Sharma" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                </div>
+
+                <div class="input-group full-width">
+                    <label>Complete Shipping Address</label>
+                    <textarea placeholder="House No, Building, Street, Area..." rows="3" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Pincode</label>
+                        <input type="text" placeholder="400001" required>
+                    </div>
+                    <div class="input-group">
+                        <label>City</label>
+                        <input type="text" placeholder="Mumbai" required>
+                    </div>
+                </div>
+
+                <div class="payment-methods">
+                    <label class="section-title">Payment Method</label>
+                    <div class="payment-options">
+                        <label class="radio-container">
+                            <input type="radio" name="pay_mode" value="COD" required>
+                            <span class="checkmark"></span>
+                            💵 Cash on Delivery (COD)
+                        </label>
+                        <label class="radio-container">
+                            <input type="radio" name="pay_mode" value="UPI">
+                            <span class="checkmark"></span>
+                            💳 UPI / Credit Card
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
